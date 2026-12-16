@@ -1,0 +1,14 @@
+interface:
+  display_name: Mechanism Lab｜現象を動かして理解する
+  short_description: 複雑な現象を、動く因果構造と操作可能なモデルへ変換する
+  default_prompt: $explain-dynamic-mechanisms を使って、この現象を動く解説と操作可能なシミュレーションにしてください。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+  brand_color: '#173B57'
+policy:
+  allow_implicit_invocation: true
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas

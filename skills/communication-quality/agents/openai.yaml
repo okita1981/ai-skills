@@ -1,0 +1,4 @@
+interface:
+  display_name: "情報伝達品質管理"
+  short_description: "報告・仕様書・提案の正確性、明瞭性、判断可能性を高め、根拠と未確認事項を保全する"
+  default_prompt: "$communication-quality を使い、読み手が判断できる文章に整えてください。"
